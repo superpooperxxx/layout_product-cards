@@ -2,17 +2,95 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0"
     />
+
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
     <title>Product cards</title>
+
     <link
       rel="stylesheet"
       href="./styles/index.scss"
     />
   </head>
   <body>
-    <h1>Product cards</h1>
+    <article
+      data-qa="card"
+      class="product"
+    >
+      <img
+        src="./images/imac.jpeg"
+        alt="APPLE A1419 iMac 27' Retina 5k Monoblock"
+        class="product__photo"
+      />
+
+      <h3 class="product__title">
+        APPLE A1419 iMac 27" Retina 5K Monoblock (MNED2UA/A)
+      </h3>
+
+      <p class="product__code">Product code: 195434</p>
+
+      <div class="product__rating">
+        <ul
+          aria-label="stars rating"
+          class="stars stars--4"
+        >
+          <li
+            aria-label="rating equal to 1"
+            class="stars__star"
+          ></li>
+
+          <li
+            aria-label="rating equal to 2"
+            class="stars__star"
+          ></li>
+
+          <li
+            aria-label="rating equal to 3"
+            class="stars__star"
+          ></li>
+
+          <li
+            aria-label="rating equal to 4"
+            class="stars__star"
+          ></li>
+
+          <li
+            aria-label="rating equal to 5"
+            class="stars__star"
+          ></li>
+        </ul>
+
+        <p class="product__reviews">Reviews: 5</p>
+      </div>
+
+      <div class="product__price">
+        <p class="product__price-label">Price:</p>
+        <p class="product__price-value">$2,199</p>
+      </div>
+
+      <a
+        data-qa="hover"
+        href="#"
+        class="product__action"
+      >
+        Buy
+      </a>
+    </article>
   </body>
 </html>
